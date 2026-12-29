@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parikshit | Embedded Systems & IoT Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { background-color: #0f172a; color: #e2e8f0; line-height: 1.6; }
+    header { background: linear-gradient(135deg, #1e293b, #0f172a); padding: 4rem 1.5rem; text-align: center; border-bottom: 1px solid #334155; }
+    header h1 { font-size: 2.5rem; color: #38bdf8; margin-bottom: 0.5rem; }
+    header p { font-size: 1.15rem; color: #94a3b8; max-width: 650px; margin: 0 auto 1.5rem; }
+    .badges span { display: inline-block; background: #1e293b; border: 1px solid #38bdf8; color: #38bdf8; padding: 0.35rem 0.85rem; border-radius: 999px; font-size: 0.85rem; margin: 0.25rem; }
+    .container { max-width: 1000px; margin: 3rem auto; padding: 0 1.5rem; }
+    h2 { font-size: 1.8rem; color: #f8fafc; margin-bottom: 1.5rem; border-left: 4px solid #38bdf8; padding-left: 0.75rem; }
+    .project-card { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 1.75rem; margin-bottom: 2rem; }
+    .project-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+    .project-header h3 { font-size: 1.4rem; color: #38bdf8; }
+    .repo-link { background: #0284c7; color: #fff; text-decoration: none; padding: 0.45rem 1rem; border-radius: 6px; font-size: 0.9rem; font-weight: 600; }
+    .repo-link:hover { background: #0369a1; }
+    .case-study-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin-top: 1rem; }
+    .cs-box { background: #0f172a; padding: 1rem; border-radius: 8px; border: 1px solid #334155; }
+    .cs-box strong { display: block; color: #38bdf8; font-size: 0.9rem; margin-bottom: 0.35rem; text-transform: uppercase; letter-spacing: 0.5px; }
+    .cs-box p { font-size: 0.95rem; color: #cbd5e1; }
+    footer { text-align: center; padding: 2.5rem 1rem; color: #64748b; border-top: 1px solid #1e293b; margin-top: 3rem; }
+    footer a { color: #38bdf8; text-decoration: none; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Parikshit</h1>
+    <p>Electronics & Communication Engineering (ECE) Student | Embedded Systems, Edge Computing & IoT Developer</p>
+    <div class="badges">
+      <span>ESP32</span>
+      <span>FreeRTOS</span>
+      <span>Embedded C / C++</span>
+      <span>MQTT & Adafruit IO</span>
+      <span>Wokwi Simulation</span>
+      <span>Edge Computing</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Internship Case Studies (Decode Labs)</h2>
+
+    <!-- Project 1 -->
+    <div class="project-card">
+      <div class="project-header">
+        <h3>01. Smart Environmental Monitor</h3>
+        <a class="repo-link" href="https://github.com/parikshitrv06-a11y/Smart-Environment-monitor" target="_blank">View GitHub Repo &rarr;</a>
+      </div>
+      <div class="case-study-grid">
+        <div class="cs-box">
+          <strong>Problem & Objective</strong>
+          <p>Continuous environmental monitoring requires reliable, concurrent sensor polling and real-time local display without blocking critical firmware tasks.</p>
+        </div>
+        <div class="cs-box">
+          <strong>Architecture & Tech Stack</strong>
+          <p>Built on ESP32 using Dual-Core FreeRTOS tasks, a DHT22 temperature/humidity sensor, and an I2C LCD display simulated in Wokwi.</p>
+        </div>
+        <div class="cs-box">
+          <strong>Key Outcome</strong>
+          <p>Achieved real-time multi-threaded telemetry acquisition and live LCD updates with zero task starvation across dual processor cores.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="project-card">
+      <div class="project-header">
+        <h3>02. Automated Irrigation Controller</h3>
+        <a class="repo-link" href="https://github.com/parikshitrv06-a11y/Automated-Irrigation-Controller" target="_blank">View GitHub Repo &rarr;</a>
+      </div>
+      <div class="case-study-grid">
+        <div class="cs-box">
+          <strong>Problem & Objective</strong>
+          <p>Manual watering leads to water waste or crop stress. Designed an autonomous controller to regulate irrigation dynamically based on soil moisture thresholds.</p>
+        </div>
+        <div class="cs-box">
+          <strong>Architecture & Tech Stack</strong>
+          <p>ESP32 microcontroller interfaced with moisture sensing inputs, automated relay/actuator control logic, and real-time status monitoring.</p>
+        </div>
+        <div class="cs-box">
+          <strong>Key Outcome</strong>
+          <p>Automated water delivery cycles with threshold hysteresis, preventing rapid relay switching while conserving water resources.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="project-card">
+      <div class="project-header">
+        <h3>03. Cloud-Connected Security Node</h3>
+        <a class="repo-link" href="https://github.com" target="_blank">View GitHub Repo &rarr;</a>
+      </div>
+      <div class="case-study-grid">
+        <div class="cs-box">
+          <strong>Problem & Objective</strong>
+          <p>Remote perimeter monitoring needs low-latency distance telemetry pushed reliably to a cloud dashboard without dynamic memory fragmentation.</p>
+        </div>
+        <div class="cs-box">
+          <strong>Architecture & Tech Stack</strong>
+          <p>ESP32 with HC-SR04 ultrasonic sensor streaming MQTT packets via PubSubClient to an Adafruit IO dashboard using static memory buffers.</p>
+        </div>
+        <div class="cs-box">
+          <strong>Key Outcome</strong>
+          <p>Delivered deterministic, non-blocking cloud telemetry and live distance plotting on Adafruit IO with secure credential management.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 4 -->
+    <div class="project-card">
+      <div class="project-header">
+        <h3>04. Edge-Computing Smart Home Appliance</h3>
+        <a class="repo-link" href="https://github.com" target="_blank">View GitHub Repo &rarr;</a>
+      </div>
+      <div class="case-study-grid">
+        <div class="cs-box">
+          <strong>Problem & Objective</strong>
+          <p>Cloud-dependent appliances fail during network outages. Implemented local edge decision-making and hardware interrupts for instant gas/smoke hazard protection.</p>
+        </div>
+        <div class="cs-box">
+          <strong>Architecture & Tech Stack</strong>
+          <p>ESP32 edge firmware utilizing hardware interrupts, fail-safe gas/smoke safety overrides, and deterministic local appliance state control.</p>
+        </div>
+        <div class="cs-box">
+          <strong>Key Outcome</strong>
+          <p>Guaranteed sub-millisecond fail-safe shutdown and alert triggering during gas/smoke emergencies independent of cloud connectivity.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>Built by Parikshit &bull; <a href="https://github.com/parikshitrv06-a11y" target="_blank">GitHub Profile</a></p>
+  </footer>
+
+</body>
+</html>
